@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+client/node_modules/
+
+# Environment files
+.env
+.env.example
+client/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+
+# Build output
+dist/
+build/
+
+# Misc
+*.log
+
+# Optional: Ignore coverage reports
+coverage/
+
+# Optional: Ignore IDE settings
+.vscode/
+.idea/
